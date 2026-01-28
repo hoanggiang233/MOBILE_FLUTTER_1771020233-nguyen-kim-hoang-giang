@@ -1,0 +1,17 @@
+d:\Baikiemtra\PcmBackend\PcmBackend.Infrastructure\bin\Debug\net8.0\PcmBackend.Infrastructure.deps.json
+d:\Baikiemtra\PcmBackend\PcmBackend.Infrastructure\bin\Debug\net8.0\PcmBackend.Infrastructure.runtimeconfig.json
+d:\Baikiemtra\PcmBackend\PcmBackend.Infrastructure\bin\Debug\net8.0\PcmBackend.Infrastructure.dll
+d:\Baikiemtra\PcmBackend\PcmBackend.Infrastructure\bin\Debug\net8.0\PcmBackend.Infrastructure.pdb
+d:\Baikiemtra\PcmBackend\PcmBackend.Infrastructure\bin\Debug\net8.0\PcmBackend.Core.dll
+d:\Baikiemtra\PcmBackend\PcmBackend.Infrastructure\bin\Debug\net8.0\PcmBackend.Core.pdb
+d:\Baikiemtra\PcmBackend\PcmBackend.Infrastructure\obj\Debug\net8.0\PcmBackend.Infrastructure.csproj.AssemblyReference.cache
+d:\Baikiemtra\PcmBackend\PcmBackend.Infrastructure\obj\Debug\net8.0\PcmBackend.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+d:\Baikiemtra\PcmBackend\PcmBackend.Infrastructure\obj\Debug\net8.0\PcmBackend.Infrastructure.AssemblyInfoInputs.cache
+d:\Baikiemtra\PcmBackend\PcmBackend.Infrastructure\obj\Debug\net8.0\PcmBackend.Infrastructure.AssemblyInfo.cs
+d:\Baikiemtra\PcmBackend\PcmBackend.Infrastructure\obj\Debug\net8.0\PcmBackend.Infrastructure.csproj.CoreCompileInputs.cache
+d:\Baikiemtra\PcmBackend\PcmBackend.Infrastructure\obj\Debug\net8.0\PcmBacke.26764775.Up2Date
+d:\Baikiemtra\PcmBackend\PcmBackend.Infrastructure\obj\Debug\net8.0\PcmBackend.Infrastructure.dll
+d:\Baikiemtra\PcmBackend\PcmBackend.Infrastructure\obj\Debug\net8.0\refint\PcmBackend.Infrastructure.dll
+d:\Baikiemtra\PcmBackend\PcmBackend.Infrastructure\obj\Debug\net8.0\PcmBackend.Infrastructure.pdb
+d:\Baikiemtra\PcmBackend\PcmBackend.Infrastructure\obj\Debug\net8.0\PcmBackend.Infrastructure.genruntimeconfig.cache
+d:\Baikiemtra\PcmBackend\PcmBackend.Infrastructure\obj\Debug\net8.0\ref\PcmBackend.Infrastructure.dll

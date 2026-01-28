@@ -1,0 +1,17 @@
+d:\Baikiemtra\PcmBackend\PcmBackend.Services\obj\Debug\net8.0\PcmBackend.Services.csproj.AssemblyReference.cache
+d:\Baikiemtra\PcmBackend\PcmBackend.Services\obj\Debug\net8.0\PcmBackend.Services.GeneratedMSBuildEditorConfig.editorconfig
+d:\Baikiemtra\PcmBackend\PcmBackend.Services\obj\Debug\net8.0\PcmBackend.Services.AssemblyInfoInputs.cache
+d:\Baikiemtra\PcmBackend\PcmBackend.Services\obj\Debug\net8.0\PcmBackend.Services.AssemblyInfo.cs
+d:\Baikiemtra\PcmBackend\PcmBackend.Services\obj\Debug\net8.0\PcmBackend.Services.csproj.CoreCompileInputs.cache
+d:\Baikiemtra\PcmBackend\PcmBackend.Services\bin\Debug\net8.0\PcmBackend.Services.deps.json
+d:\Baikiemtra\PcmBackend\PcmBackend.Services\bin\Debug\net8.0\PcmBackend.Services.dll
+d:\Baikiemtra\PcmBackend\PcmBackend.Services\bin\Debug\net8.0\PcmBackend.Services.pdb
+d:\Baikiemtra\PcmBackend\PcmBackend.Services\bin\Debug\net8.0\PcmBackend.Core.dll
+d:\Baikiemtra\PcmBackend\PcmBackend.Services\bin\Debug\net8.0\PcmBackend.Infrastructure.dll
+d:\Baikiemtra\PcmBackend\PcmBackend.Services\bin\Debug\net8.0\PcmBackend.Core.pdb
+d:\Baikiemtra\PcmBackend\PcmBackend.Services\bin\Debug\net8.0\PcmBackend.Infrastructure.pdb
+d:\Baikiemtra\PcmBackend\PcmBackend.Services\obj\Debug\net8.0\PcmBacke.4F3C8D40.Up2Date
+d:\Baikiemtra\PcmBackend\PcmBackend.Services\obj\Debug\net8.0\PcmBackend.Services.dll
+d:\Baikiemtra\PcmBackend\PcmBackend.Services\obj\Debug\net8.0\refint\PcmBackend.Services.dll
+d:\Baikiemtra\PcmBackend\PcmBackend.Services\obj\Debug\net8.0\PcmBackend.Services.pdb
+d:\Baikiemtra\PcmBackend\PcmBackend.Services\obj\Debug\net8.0\ref\PcmBackend.Services.dll
